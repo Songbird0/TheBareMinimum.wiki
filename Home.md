@@ -1,4 +1,4 @@
-### Bienvenue sur le wiki du survival dev kit ! :-)
+# **Bienvenue sur le wiki du survival dev kit ! :-)**
 
 ## Mises à jour du logiciel:
 
