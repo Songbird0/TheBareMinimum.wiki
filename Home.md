@@ -4,6 +4,7 @@
 
 - 1.0_0-ALPHA: Première version, stable mais incomplète, de la bibliothèque.
 - 2.2_0-ALPHA: Ajout d'un correcteur, ajout d'une classe division euclidienne.
+- 2.3_2-ALPHA: Refonte totale de la Downloader class (usine à gaz :D), éclaircissement du code, et correction de bugs.
 
 ## Prévision pour les prochaines mises à jour:
 
